@@ -39,7 +39,7 @@ runs:
       with:
         cluster_name: cluster
         # The kind version to use
-        version: v0.25.0
+        version: v0.33.0
         # The Docker image for the cluster nodes - https://hub.docker.com/r/kindest/node/
         node_image: kindest/node:v1.30.6@sha256:b6d08db72079ba5ae1f4a88a09025c0a904af3b52387643c285442afb05ab994
         # The path to the kind config file
