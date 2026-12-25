@@ -1,4 +1,4 @@
-ARG CI_BASE=registry.access.redhat.com/ubi8/go-toolset:1.21
+ARG CI_BASE=registry.access.redhat.com/ubi8/go-toolset:1.27.5-1798099774
 
 FROM ${CI_BASE} as stage1
 
